@@ -1,0 +1,43 @@
+item,check,values,max_abs_difference,tolerance,result
+"Table 3; Table S7 (a_r, b_r)","posterior mean, SD and 90% highest-density interval from the draws (fwd)",92,2.531308496145357e-14,0.001,pass
+Table 3,"posterior mean, SD and 90% highest-density interval from the draws (rev)",92,6.661338147750939e-15,0.001,pass
+Table S5 (heat-balance fit),"posterior mean, SD and 90% highest-density interval from the draws (fwd_fluxlik)",96,1.865174681370263e-14,0.001,pass
+Table S5 (AR(1) fit),"posterior mean, SD and 90% highest-density interval from the draws (fwd_ar1)",96,1.7319479184152442e-14,0.001,pass
+Table S5 (wide priors),"posterior mean, SD and 90% highest-density interval from the draws (fwd_wideprior)",92,1.2434497875801753e-14,0.001,pass
+"Tables 3, S7 and S9",tables/summary.json equals posterior_fwd.csv,138,0.0,1e-09,pass
+"Tables 3, S7 and S9",tables/summary.json equals posterior_rev.csv,138,0.0,1e-09,pass
+Table S37,posterior correlations from the draws,324,7.882583474838611e-15,1e-05,pass
+Table 5 (contraction),1 - posterior/prior variance (exact prior variance),12,0.0009481002589903052,0.005,pass
+Table S39,"posterior means, SDs and their ratio",60,4.440892098500626e-16,0.0001,pass
+"Table S5 (parameters, clear-sky emissivity at 4 cm)",from the draws of the four fits,20,1.7763568394002505e-15,0.0001,pass
+"Table S7 (days, means)",regime means from regimes_daily.pkl,16,0.0049913627420759,0.0051,pass
+Tables 5 and S9 (coverage),200 replicates,18,0.0,0.00051,pass
+Table S9 (bias),200 replicates,18,4.997390058269959e-05,5.1e-05,pass
+Tables 6 and S38,base2: law MBE and RMSE per replicate from the hourly series,300,9.71445146547012e-17,1e-06,pass
+Tables 6 and S38,base2: retrieval MBE and RMSE per replicate (smoother mean; the stored scores use a sampled ensemble),100,1.6886683409215314e-05,0.0005,pass
+Table S11,struct: law MBE and RMSE per replicate from the hourly series,120,9.71445146547012e-17,1e-06,pass
+Table S11,struct: retrieval MBE and RMSE per replicate (smoother mean; the stored scores use a sampled ensemble),40,8.778931801095569e-06,0.0005,pass
+Table S4,fluxlik: law MBE and RMSE per replicate from the hourly series,60,9.71445146547012e-17,1e-06,pass
+Table S4,fluxlik: retrieval MBE and RMSE per replicate (smoother mean; the stored scores use a sampled ensemble),20,4.954545033838964e-06,0.0005,pass
+Table S16,ar1: law MBE and RMSE per replicate from the hourly series,60,9.71445146547012e-17,1e-06,pass
+Table S16,ar1: retrieval MBE and RMSE per replicate (smoother mean; the stored scores use a sampled ensemble),20,6.58868551699221e-06,0.0005,pass
+"Section 2.4 (k, s_cal)",recalibration parameters,10,0.0,1e-09,pass
+Table 6 (last row),recal_eval.csv,28,0.0,1e-09,pass
+Table S10,recal_levels.csv,80,0.0,1e-09,pass
+Table S11 (recalibrated rows),recal_struct.csv,96,0.0,1e-09,pass
+Table S42 (precipitable-water and sky strata),from the hourly series; wind and conductance strata need the station forcing,96,1.1102230246251565e-16,1e-09,pass
+Table S31,set width = high - low mean emissivity; relative area = reference q / extreme q (Y1 -> Y2 reference = Q50),42,4.440892098500626e-16,1e-12,pass
+Table S31,reference cooling potential of the Year 1 -> Year 2 rows equals the posterior median Q50,7,0.0,1e-12,pass
+Table S31,"nested tolerances give nested ranges (width and area range non-decreasing in delta, both directions)",6,0.0,0.0,pass
+Table S31,H1 decision: width at 0.01 K above 0.02 in both directions (idlim_summary.json),3,0.0,1e-12,pass
+Table S32,per-run widths and area range from the per-run bounds (81 runs),324,6.661338147750939e-16,1e-12,pass
+Table S32,"medians and 10th/90th percentiles over the draws, from idlim_datavolume_runs.csv",230,2.220446049250313e-16,1e-12,pass
+Tables S31 and S32,tolerance-set width (+0.05 K) with all Year 1 nights agrees between the two separate searches,1,1.968526397444492e-09,1e-06,pass
+Table S32,H2 ratios 100%/25% and decision (idlim_summary.json),5,4.440892098500626e-16,1e-12,pass
+Tables S33 and S34,"area = Q50 / extreme cooling potential; relative half-range (Amax - Amin)/(Amax + Amin); largest deviation max(1 - Amin, Amax - 1)",882,2.220446049250313e-16,1e-12,pass
+Tables S33 and S34,tighter accuracies give nested sets (width and area range not larger; 147 cells),1,0.0,0.0,pass
+Table S33,H5 cells within 10% (both measures) and decision (idlim_summary.json),3,0.0,0.0,pass
+Table 11 and Fig. 10d,identified-set rows of idlim_sets.json equal the unconstrained grid cell and the +0.05 K tolerance row,10,1.4210854715202004e-14,1e-12,pass
+Table S35,both columns and their difference rebuilt from the idlim_*_subset and idlim_*_combined outputs,87,9.73613550891983e-17,1e-12,pass
+Table S35,subset run on the adopted files reproduces the full run where both computed the same quantity (tolerance rows),4,0.0,1e-09,pass
+results_manifest.csv,every named file exists,73,,,pass
